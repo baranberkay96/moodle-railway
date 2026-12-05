@@ -1,5 +1,5 @@
 {
-  "name": "Moodle 5.3 LMS Online Learning Platform",
+  "name": "Moodle LMS Online Learning Platform",
   "description": "Courses, quizzes and grades for schools and teams, with cron and caching.",
   "category": "Other",
   "tags": [
@@ -346,5 +346,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Moodle 5.3 LMS Online Learning Platform"
 }

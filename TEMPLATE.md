@@ -1,10 +1,10 @@
-# Moodle 5.3 LMS Online Learning Platform — Railway template spec
+# Moodle LMS Online Learning Platform — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Moodle 5.3 LMS Online Learning Platform** (version label `5.3`: Moodle numbers its major releases X.Y — 5.0, 5.1, 5.2, 5.3 are separate major releases with different requirements and layouts; 5.3 is the current LTS. "Moodle 5" would not identify what is deployed.) |
+| Name | **Moodle LMS Online Learning Platform** (version label `5.3`: Moodle numbers its major releases X.Y — 5.0, 5.1, 5.2, 5.3 are separate major releases with different requirements and layouts; 5.3 is the current LTS. "Moodle 5" would not identify what is deployed.) |
 | Description | Courses, quizzes and grades for schools and teams, with cron and caching. (73 chars, unchanged from LISTINGS_ROUND2.md) |
 | Category | Other |
 | Tags | moodle, lms, e-learning, education, php, postgres, redis |
